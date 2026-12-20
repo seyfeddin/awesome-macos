@@ -24,6 +24,7 @@ A comprehensive list of awesome macOS frameworks & libraries.
 * [Alamofire](https://github.com/Alamofire/Alamofire) - A HTTP networking library written in Swift. :large_orange_diamond:
 * [AFNetworking](https://github.com/AFNetworking/AFNetworking) - A HTTP networking library written in Objective-C.
 * [TRON](https://github.com/MLSDev/TRON) - Lightweight network abstraction layer, written on top of Alamofire. :large_orange_diamond:
+* [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## SVG
 * [IJSVG](https://github.com/curthard89/IJSVG) - OSX SVG Library
